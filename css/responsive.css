@@ -1,0 +1,2 @@
+@media print{#ctrl,#bar{display:none}}
+@media (max-width:700px){#ctrl{transform:scale(.8);transform-origin:right bottom}}

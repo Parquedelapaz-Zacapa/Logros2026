@@ -1,0 +1,77 @@
+[
+ {
+  "estado": "VERIFICADO",
+  "dato": "Mantenimiento: 698 mantenimientos (ene-nov 2026)",
+  "observacion": "Los 11 totales mensuales se recalcularon desde las tablas y coinciden con 66, 64, 68, 63, 44, 75, 74, 73, 71, 49, 51."
+ },
+ {
+  "estado": "DERIVADO",
+  "dato": "Mantenimiento por tipo: riego 492, mantenimientos varios 123, chapeado 78, fumigación 5",
+  "observacion": "Suma de las filas de las tablas por «Nombre de la actividad»; total 698."
+ },
+ {
+  "estado": "VERIFICADO",
+  "dato": "Comunicación: 1,545,854 + 122,550 + 168,800 = 1,837,204",
+  "observacion": "Coincide con el total del informe."
+ },
+ {
+  "estado": "VERIFICADO",
+  "dato": "Academias: 123 + 25 + 17 = 165 inscritos; 145 + 20 = 165; 104 activos",
+  "observacion": "Tabla del informe."
+ },
+ {
+  "estado": "VERIFICADO",
+  "dato": "Academias: usuarios atendidos por mes, total 6,703",
+  "observacion": "Leído de la imagen incrustada; la suma de los 12 meses da 6,703. El informe lo rotula «total anual calculado»; el documento de Atención al Usuario está fechado el 3 de diciembre, por lo que conviene confirmar los datos de diciembre."
+ },
+ {
+  "estado": "PENDIENTE DE VALIDACIÓN",
+  "dato": "Reservas de cancha (361) y de espacios (307)",
+  "observacion": "El prompt las ubica en Asistencia financiera; el informe de esa área no las contiene, aparecen en Atención al Usuario y se presentan allí."
+ },
+ {
+  "estado": "PENDIENTE DE VALIDACIÓN",
+  "dato": "Atención al usuario: cuadro de 180 establecimientos/instituciones y 8,898 usuarios",
+  "observacion": "El informe no aclara si se cuentan visitas, establecimientos o eventos. Dentro del documento aparece junto a una plantilla sin completar («agregar cantidad de personas»)."
+ },
+ {
+  "estado": "PENDIENTE DE VALIDACIÓN",
+  "dato": "Atención al usuario: ≈564 usuarios informados",
+  "observacion": "Cifra aproximada según el informe."
+ },
+ {
+  "estado": "DERIVADO",
+  "dato": "Vigilancia: 1 coordinador, 2 jefes de grupo, 7 vigilantes",
+  "observacion": "Los 2 y 7 constan en el informe; el coordinador aparece en el encabezado."
+ },
+ {
+  "estado": "PENDIENTE DE VALIDACIÓN",
+  "dato": "Conserjería y Monitores: todo el texto",
+  "observacion": "Redactado a partir de las fotografías; sin informe. Confirmar con cada área."
+ },
+ {
+  "estado": "PENDIENTE DE VALIDACIÓN",
+  "dato": "Clínica y primeros auxilios",
+  "observacion": "Información comunicada por el responsable médico; no hay documento ni fotografías. Sin cifras."
+ },
+ {
+  "estado": "NO DISPONIBLE",
+  "dato": "Asistencia financiera: desglose mensual de requisiciones",
+  "observacion": "El informe solo da el total anual (174)."
+ },
+ {
+  "estado": "NO DISPONIBLE",
+  "dato": "Comunicación social: evolución mensual",
+  "observacion": "Hay capturas de estadísticas mensuales en el Word, no transcritas."
+ },
+ {
+  "estado": "NO DISPONIBLE",
+  "dato": "Fotografías de Atención al usuario, Asistencia financiera y Clínica",
+  "observacion": "Sus documentos no incluyen fotografías de actividades (solo gráficos o tablas)."
+ },
+ {
+  "estado": "PENDIENTE DE VALIDACIÓN",
+  "dato": "Privacidad",
+  "observacion": "Varias fotografías muestran personas, incluidas algunas menores. Confirmar autorizaciones antes de publicar."
+ }
+]

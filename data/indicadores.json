@@ -1,0 +1,360 @@
+[
+ {
+  "area": "Academias deportivas",
+  "indicador": "usuarios activos en la academia de fútbol",
+  "valor": "104",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Academias deportivas",
+  "indicador": "actividades a cargo de la academia en 2026",
+  "valor": "16",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Academias deportivas",
+  "indicador": "inscritos 2024-2026",
+  "valor": "165",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Academias deportivas",
+  "indicador": "usuarios activos",
+  "valor": "104",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Academias deportivas",
+  "indicador": "nuevas inscripciones en 2026",
+  "valor": "17",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Academias deportivas",
+  "indicador": "Usuarios atendidos por mes",
+  "periodo": "enero-diciembre 2026",
+  "etiquetas": [
+   "Ene",
+   "Feb",
+   "Mar",
+   "Abr",
+   "May",
+   "Jun",
+   "Jul",
+   "Ago",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dic"
+  ],
+  "valores": [
+   669,
+   442,
+   555,
+   742,
+   701,
+   745,
+   656,
+   517,
+   594,
+   473,
+   294,
+   315
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Academias deportivas",
+  "indicador": "Inscritos por año",
+  "periodo": "2024-2026",
+  "etiquetas": [
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "valores": [
+   123,
+   25,
+   17
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Academias deportivas",
+  "indicador": "Inscritos por sexo",
+  "periodo": "2024-2026",
+  "etiquetas": [
+   "Niños y jóvenes",
+   "Niñas y jóvenes"
+  ],
+  "valores": [
+   145,
+   20
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Asistencia financiera",
+  "indicador": "requisiciones elaboradas, enero-diciembre 2026",
+  "valor": "174",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Asistencia financiera",
+  "indicador": "formularios de requisición, enero-diciembre",
+  "valor": "174",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Asistencia financiera",
+  "indicador": "requisiciones de bienes, suministros, obras y servicios",
+  "valor": "174",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Asistencia financiera",
+  "indicador": "periodo documentado, 2026",
+  "valor": "Ene-Dic",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Atención al usuario",
+  "indicador": "reservas de cancha realizadas en 2026",
+  "valor": "361",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Atención al usuario",
+  "indicador": "usuarios informados sobre la Ventanilla Ágil",
+  "valor": "≈564",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Atención al usuario",
+  "indicador": "reservas de cancha",
+  "valor": "361",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Atención al usuario",
+  "indicador": "reservas de espacios atendidas",
+  "valor": "307",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Atención al usuario",
+  "indicador": "usuarios informados sobre Ventanilla Ágil",
+  "valor": "≈564",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Atención al usuario",
+  "indicador": "Usuarios por tipo de establecimiento o institución",
+  "periodo": "2026",
+  "etiquetas": [
+   "Establecimientos públicos (21)",
+   "Establecimientos privados (15)",
+   "Instituciones gubernamentales (18)",
+   "Instituciones privadas (8)",
+   "Otros (118)"
+  ],
+  "valores": [
+   1585,
+   1620,
+   2169,
+   1188,
+   2336
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Atención al usuario",
+  "indicador": "Reservas atendidas",
+  "periodo": "2026",
+  "etiquetas": [
+   "Cancha",
+   "Espacios"
+  ],
+  "valores": [
+   361,
+   307
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Comunicación social",
+  "indicador": "visualizaciones en redes sociales",
+  "valor": "1.84 M",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Comunicación social",
+  "indicador": "visualizaciones en total",
+  "valor": "1,837,204",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Comunicación social",
+  "indicador": "Facebook",
+  "valor": "1,545,854",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Comunicación social",
+  "indicador": "TikTok",
+  "valor": "168,800",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Comunicación social",
+  "indicador": "Instagram",
+  "valor": "122,550",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Comunicación social",
+  "indicador": "Visualizaciones por plataforma",
+  "periodo": "2026",
+  "etiquetas": [
+   "Facebook",
+   "TikTok",
+   "Instagram"
+  ],
+  "valores": [
+   1545854,
+   168800,
+   122550
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Comunicación social",
+  "indicador": "Participación por plataforma",
+  "periodo": "2026",
+  "etiquetas": [
+   "Facebook",
+   "TikTok",
+   "Instagram"
+  ],
+  "valores": [
+   1545854,
+   168800,
+   122550
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Mantenimiento y jardinería",
+  "indicador": "mantenimientos registrados, enero-noviembre 2026",
+  "valor": "698",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Mantenimiento y jardinería",
+  "indicador": "mantenimientos, enero-noviembre 2026",
+  "valor": "698",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Mantenimiento y jardinería",
+  "indicador": "riegos",
+  "valor": "492",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Mantenimiento y jardinería",
+  "indicador": "mantenimientos varios",
+  "valor": "123",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Mantenimiento y jardinería",
+  "indicador": "Mantenimientos por mes",
+  "periodo": "enero-noviembre 2026",
+  "etiquetas": [
+   "Ene",
+   "Feb",
+   "Mar",
+   "Abr",
+   "May",
+   "Jun",
+   "Jul",
+   "Ago",
+   "Sep",
+   "Oct",
+   "Nov"
+  ],
+  "valores": [
+   66,
+   64,
+   68,
+   63,
+   44,
+   75,
+   74,
+   73,
+   71,
+   49,
+   51
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Mantenimiento y jardinería",
+  "indicador": "Distribución por tipo",
+  "periodo": "enero-noviembre 2026",
+  "etiquetas": [
+   "Riego",
+   "Mantenimientos varios",
+   "Chapeado",
+   "Fumigación"
+  ],
+  "valores": [
+   492,
+   123,
+   78,
+   5
+  ],
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Vigilancia",
+  "indicador": "jefes de grupo y elementos de vigilancia",
+  "valor": "2 + 7",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Vigilancia",
+  "indicador": "coordinador",
+  "valor": "1",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Vigilancia",
+  "indicador": "jefes de grupo",
+  "valor": "2",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Vigilancia",
+  "indicador": "elementos de vigilancia",
+  "valor": "7",
+  "estado": "VERIFICADO"
+ },
+ {
+  "area": "Vigilancia",
+  "indicador": "Organización del equipo",
+  "periodo": "2026",
+  "etiquetas": [
+   "Coordinador",
+   "Jefes de grupo",
+   "Elementos de vigilancia"
+  ],
+  "valores": [
+   1,
+   2,
+   7
+  ],
+  "estado": "VERIFICADO"
+ }
+]
